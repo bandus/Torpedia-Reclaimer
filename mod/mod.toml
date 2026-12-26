@@ -1,0 +1,19 @@
+id = "reclaimer"
+name = "Torpedia Reclaimer"
+version = "0.1.0"
+version_message = """
+Adds the Reclaimer, a powered shredder that breaks crafted items down and gives back part of what they were made of.
+
+Build one, then right-click an item and choose Reclaim. Crew carry it over and shred it. The better their Salvage skill, the more comes back: 40% at level 0, up to 60% at level 20.
+"""
+author = "Bandus"
+description = "A shredder that breaks crafted gear, ammunition and materials back down into part of their ingredients."
+assets = [
+"Data/Reclaimer.xml",
+]
+
+[torpediaml]
+required_version = "0.6.0"
+
+[torpediaml.github]
+url = "https://github.com/bandus/Torpedia-Reclaimer"

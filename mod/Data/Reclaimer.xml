@@ -1,0 +1,1449 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/make_data.py. Change it there. -->
+<Defs>
+    <Texture Id="Reclaimer.Well" Path="Textures/Well.png" />
+    <Texture Id="Reclaimer.Housing" Path="Textures/Housing.png" />
+    <Texture Id="Reclaimer.Hopper" Path="Textures/Hopper.png" />
+    <Texture Id="Reclaimer.Roller" Path="Textures/Roller.png" />
+    <Texture Id="Reclaimer.Scrap1" Path="Textures/Scrap1.png" />
+    <Texture Id="Reclaimer.Scrap2" Path="Textures/Scrap2.png" />
+    <Texture Id="Reclaimer.Scrap3" Path="Textures/Scrap3.png" />
+    <Texture Id="Reclaimer.Shard" Path="Textures/Shard.png" />
+    <Texture Id="Reclaimer.Glass" Path="Textures/Glass.png" />
+
+    <SoundFile Id="Reclaimer.Working_ogg" Path="Sounds/ReclaimerWorking.ogg">
+        <Loop/>
+        <StartTime Min="0" Max="1" Mode="Ratio"/>
+    </SoundFile>
+    <Sound Id="Reclaimer.Working">
+        <ChannelRef Id="DevicesChannel"/>
+        <SpatialRef Id="DeviceSpatial"/>
+        <SoundGroupRef Id="DeviceSoundGroup"/>
+        <Volume Value="0.5"/>
+        <FadeIn Time="0.4"/>
+        <FadeOut Time="0.5"/>
+        <SoundFileRef Id="Reclaimer.Working_ogg"/>
+    </Sound>
+
+    <AnimationClip Id="ReclaimerRunning" Duration="3.2" Loop="false">
+        <Track Handle="Roller Left">
+            <Rotation Sample="Linear">
+                <Key Time="0" Degrees="0" />
+                <Key Time="0.8" Degrees="-90" />
+                <Key Time="1.6" Degrees="-180" />
+                <Key Time="2.4" Degrees="-270" />
+                <Key Time="3.2" Degrees="-360" />
+            </Rotation>
+        </Track>
+        <Track Handle="Roller Right">
+            <Rotation Sample="Linear">
+                <Key Time="0" Degrees="0" />
+                <Key Time="0.8" Degrees="90" />
+                <Key Time="1.6" Degrees="180" />
+                <Key Time="2.4" Degrees="270" />
+                <Key Time="3.2" Degrees="360" />
+            </Rotation>
+        </Track>
+        <Track Handle="Scrap 1">
+            <Position Sample="Linear">
+                <Key Time="0" X="0" Y="-0.1202" />
+                <Key Time="0.04" X="0" Y="-0.1352" />
+                <Key Time="0.08" X="0" Y="-0.1502" />
+                <Key Time="0.12" X="0" Y="-0.1653" />
+                <Key Time="0.16" X="0" Y="-0.1803" />
+                <Key Time="0.2" X="0.0013" Y="-0.1907" />
+                <Key Time="0.24" X="-0.0078" Y="-0.1884" />
+                <Key Time="0.28" X="0.0074" Y="-0.2" />
+                <Key Time="0.32" X="-0.0005" Y="-0.2101" />
+                <Key Time="0.36" X="-0.0068" Y="-0.2067" />
+                <Key Time="0.4" X="0.0081" Y="-0.2108" />
+                <Key Time="0.44" X="-0.0023" Y="-0.2301" />
+                <Key Time="0.48" X="-0.0056" Y="-0.242" />
+                <Key Time="0.52" X="0.0085" Y="-0.2431" />
+                <Key Time="0.56" X="-0.0039" Y="-0.2539" />
+                <Key Time="0.6" X="-0.0042" Y="-0.2735" />
+                <Key Time="0.64" X="0.0086" Y="-0.2813" />
+                <Key Time="0.68" X="-0.0054" Y="-0.2831" />
+                <Key Time="0.72" X="-0.0025" Y="-0.2979" />
+                <Key Time="0.76" X="0.0082" Y="-0.3159" />
+                <Key Time="0.8" X="-0.0067" Y="-0.3201" />
+                <Key Time="0.84" X="-0.0008" Y="-0.3242" />
+                <Key Time="0.88" X="0.0075" Y="-0.3421" />
+                <Key Time="0.92" X="-0.0076" Y="-0.357" />
+                <Key Time="0.96" X="0.001" Y="-0.3588" />
+                <Key Time="1" X="0.0065" Y="-0.3665" />
+                <Key Time="1.04" X="-0.0083" Y="-0.386" />
+                <Key Time="1.08" X="0.0027" Y="-0.397" />
+                <Key Time="1.12" X="0.0052" Y="-0.3981" />
+                <Key Time="1.16" X="-0.0086" Y="-0.4099" />
+                <Key Time="1.2" X="0.0043" Y="-0.4292" />
+                <Key Time="1.24" X="0.0037" Y="-0.4361" />
+                <Key Time="1.28" X="0" Y="-0.4444" />
+                <Key Time="1.32" X="0" Y="-0.4547" />
+                <Key Time="1.36" X="0" Y="0" />
+                <Key Time="1.4" X="0" Y="0" />
+                <Key Time="1.44" X="0" Y="0" />
+                <Key Time="1.48" X="0" Y="0" />
+                <Key Time="1.52" X="0" Y="0" />
+                <Key Time="1.56" X="0" Y="0" />
+                <Key Time="1.6" X="0" Y="0" />
+                <Key Time="1.64" X="0" Y="0" />
+                <Key Time="1.68" X="0" Y="0" />
+                <Key Time="1.72" X="0" Y="0" />
+                <Key Time="1.76" X="0" Y="0" />
+                <Key Time="1.8" X="0" Y="0" />
+                <Key Time="1.84" X="0" Y="0" />
+                <Key Time="1.88" X="0" Y="0" />
+                <Key Time="1.92" X="0" Y="0" />
+                <Key Time="1.96" X="0" Y="0" />
+                <Key Time="2" X="0" Y="0" />
+                <Key Time="2.04" X="0" Y="0" />
+                <Key Time="2.08" X="0" Y="0" />
+                <Key Time="2.12" X="0" Y="0" />
+                <Key Time="2.16" X="0" Y="0" />
+                <Key Time="2.2" X="0" Y="0" />
+                <Key Time="2.24" X="0" Y="0" />
+                <Key Time="2.28" X="0" Y="0" />
+                <Key Time="2.32" X="0" Y="0" />
+                <Key Time="2.36" X="0" Y="0" />
+                <Key Time="2.4" X="0" Y="0" />
+                <Key Time="2.44" X="0" Y="0" />
+                <Key Time="2.48" X="0" Y="0" />
+                <Key Time="2.52" X="0" Y="0" />
+                <Key Time="2.56" X="0" Y="0" />
+                <Key Time="2.6" X="0" Y="0" />
+                <Key Time="2.64" X="0" Y="0" />
+                <Key Time="2.68" X="0" Y="0" />
+                <Key Time="2.72" X="0" Y="0" />
+                <Key Time="2.76" X="0" Y="0" />
+                <Key Time="2.8" X="0" Y="0" />
+                <Key Time="2.84" X="0" Y="0" />
+                <Key Time="2.88" X="0" Y="0" />
+                <Key Time="2.92" X="0" Y="-0.015" />
+                <Key Time="2.96" X="0" Y="-0.03" />
+                <Key Time="3" X="0" Y="-0.0451" />
+                <Key Time="3.04" X="0" Y="-0.0601" />
+                <Key Time="3.08" X="0" Y="-0.0751" />
+                <Key Time="3.12" X="0" Y="-0.0901" />
+                <Key Time="3.16" X="0" Y="-0.1052" />
+                <Key Time="3.2" X="0" Y="-0.1202" />
+            </Position>
+            <Rotation Sample="Linear">
+                <Key Time="0" Degrees="-21.8212" />
+                <Key Time="0.04" Degrees="-21.0203" />
+                <Key Time="0.08" Degrees="-19.6124" />
+                <Key Time="0.12" Degrees="-17.663" />
+                <Key Time="0.16" Degrees="-15.2631" />
+                <Key Time="0.2" Degrees="-12.5246" />
+                <Key Time="0.24" Degrees="-9.5751" />
+                <Key Time="0.28" Degrees="-6.5522" />
+                <Key Time="0.32" Degrees="-3.5968" />
+                <Key Time="0.36" Degrees="-0.8467" />
+                <Key Time="0.4" Degrees="1.5699" />
+                <Key Time="0.44" Degrees="3.5404" />
+                <Key Time="0.48" Degrees="4.9727" />
+                <Key Time="0.52" Degrees="5.8003" />
+                <Key Time="0.56" Degrees="5.9844" />
+                <Key Time="0.6" Degrees="5.5165" />
+                <Key Time="0.64" Degrees="4.4185" />
+                <Key Time="0.68" Degrees="2.7414" />
+                <Key Time="0.72" Degrees="0.5636" />
+                <Key Time="0.76" Degrees="-2.0136" />
+                <Key Time="0.8" Degrees="-4.8698" />
+                <Key Time="0.84" Degrees="-7.8719" />
+                <Key Time="0.88" Degrees="-10.8801" />
+                <Key Time="0.92" Degrees="-13.7539" />
+                <Key Time="0.96" Degrees="-16.3595" />
+                <Key Time="1" Degrees="-18.5754" />
+                <Key Time="1.04" Degrees="-20.2981" />
+                <Key Time="1.08" Degrees="-21.4475" />
+                <Key Time="1.12" Degrees="-21.97" />
+                <Key Time="1.16" Degrees="-21.8411" />
+                <Key Time="1.2" Degrees="-21.0668" />
+                <Key Time="1.24" Degrees="-19.6834" />
+                <Key Time="1.28" Degrees="-17.7553" />
+                <Key Time="1.32" Degrees="-15.3723" />
+                <Key Time="1.36" Degrees="0" />
+                <Key Time="1.4" Degrees="0" />
+                <Key Time="1.44" Degrees="0" />
+                <Key Time="1.48" Degrees="0" />
+                <Key Time="1.52" Degrees="0" />
+                <Key Time="1.56" Degrees="0" />
+                <Key Time="1.6" Degrees="0" />
+                <Key Time="1.64" Degrees="0" />
+                <Key Time="1.68" Degrees="0" />
+                <Key Time="1.72" Degrees="0" />
+                <Key Time="1.76" Degrees="0" />
+                <Key Time="1.8" Degrees="0" />
+                <Key Time="1.84" Degrees="0" />
+                <Key Time="1.88" Degrees="0" />
+                <Key Time="1.92" Degrees="0" />
+                <Key Time="1.96" Degrees="0" />
+                <Key Time="2" Degrees="0" />
+                <Key Time="2.04" Degrees="0" />
+                <Key Time="2.08" Degrees="0" />
+                <Key Time="2.12" Degrees="0" />
+                <Key Time="2.16" Degrees="0" />
+                <Key Time="2.2" Degrees="0" />
+                <Key Time="2.24" Degrees="0" />
+                <Key Time="2.28" Degrees="0" />
+                <Key Time="2.32" Degrees="0" />
+                <Key Time="2.36" Degrees="0" />
+                <Key Time="2.4" Degrees="0" />
+                <Key Time="2.44" Degrees="0" />
+                <Key Time="2.48" Degrees="0" />
+                <Key Time="2.52" Degrees="0" />
+                <Key Time="2.56" Degrees="0" />
+                <Key Time="2.6" Degrees="0" />
+                <Key Time="2.64" Degrees="0" />
+                <Key Time="2.68" Degrees="0" />
+                <Key Time="2.72" Degrees="0" />
+                <Key Time="2.76" Degrees="0" />
+                <Key Time="2.8" Degrees="0" />
+                <Key Time="2.84" Degrees="0" />
+                <Key Time="2.88" Degrees="-8" />
+                <Key Time="2.92" Degrees="-11.0053" />
+                <Key Time="2.96" Degrees="-13.8704" />
+                <Key Time="3" Degrees="-16.4619" />
+                <Key Time="3.04" Degrees="-18.6588" />
+                <Key Time="3.08" Degrees="-20.3588" />
+                <Key Time="3.12" Degrees="-21.4826" />
+                <Key Time="3.16" Degrees="-21.9778" />
+                <Key Time="3.2" Degrees="-21.8212" />
+            </Rotation>
+            <Color Sample="Linear">
+                <Key Time="0" A="1" />
+                <Key Time="0.04" A="1" />
+                <Key Time="0.08" A="1" />
+                <Key Time="0.12" A="1" />
+                <Key Time="0.16" A="1" />
+                <Key Time="0.2" A="1" />
+                <Key Time="0.24" A="1" />
+                <Key Time="0.28" A="1" />
+                <Key Time="0.32" A="1" />
+                <Key Time="0.36" A="1" />
+                <Key Time="0.4" A="1" />
+                <Key Time="0.44" A="1" />
+                <Key Time="0.48" A="1" />
+                <Key Time="0.52" A="1" />
+                <Key Time="0.56" A="1" />
+                <Key Time="0.6" A="1" />
+                <Key Time="0.64" A="1" />
+                <Key Time="0.68" A="1" />
+                <Key Time="0.72" A="1" />
+                <Key Time="0.76" A="1" />
+                <Key Time="0.8" A="1" />
+                <Key Time="0.84" A="1" />
+                <Key Time="0.88" A="1" />
+                <Key Time="0.92" A="1" />
+                <Key Time="0.96" A="1" />
+                <Key Time="1" A="1" />
+                <Key Time="1.04" A="1" />
+                <Key Time="1.08" A="0.9916" />
+                <Key Time="1.12" A="0.8413" />
+                <Key Time="1.16" A="0.6911" />
+                <Key Time="1.2" A="0.5409" />
+                <Key Time="1.24" A="0.3906" />
+                <Key Time="1.28" A="0.2404" />
+                <Key Time="1.32" A="0.0901" />
+                <Key Time="1.36" A="0" />
+                <Key Time="1.4" A="0" />
+                <Key Time="1.44" A="0" />
+                <Key Time="1.48" A="0" />
+                <Key Time="1.52" A="0" />
+                <Key Time="1.56" A="0" />
+                <Key Time="1.6" A="0" />
+                <Key Time="1.64" A="0" />
+                <Key Time="1.68" A="0" />
+                <Key Time="1.72" A="0" />
+                <Key Time="1.76" A="0" />
+                <Key Time="1.8" A="0" />
+                <Key Time="1.84" A="0" />
+                <Key Time="1.88" A="0" />
+                <Key Time="1.92" A="0" />
+                <Key Time="1.96" A="0" />
+                <Key Time="2" A="0" />
+                <Key Time="2.04" A="0" />
+                <Key Time="2.08" A="0" />
+                <Key Time="2.12" A="0" />
+                <Key Time="2.16" A="0" />
+                <Key Time="2.2" A="0" />
+                <Key Time="2.24" A="0" />
+                <Key Time="2.28" A="0" />
+                <Key Time="2.32" A="0" />
+                <Key Time="2.36" A="0" />
+                <Key Time="2.4" A="0" />
+                <Key Time="2.44" A="0" />
+                <Key Time="2.48" A="0" />
+                <Key Time="2.52" A="0" />
+                <Key Time="2.56" A="0" />
+                <Key Time="2.6" A="0" />
+                <Key Time="2.64" A="0" />
+                <Key Time="2.68" A="0" />
+                <Key Time="2.72" A="0" />
+                <Key Time="2.76" A="0" />
+                <Key Time="2.8" A="0" />
+                <Key Time="2.84" A="0" />
+                <Key Time="2.88" A="1" />
+                <Key Time="2.92" A="1" />
+                <Key Time="2.96" A="1" />
+                <Key Time="3" A="1" />
+                <Key Time="3.04" A="1" />
+                <Key Time="3.08" A="1" />
+                <Key Time="3.12" A="1" />
+                <Key Time="3.16" A="1" />
+                <Key Time="3.2" A="1" />
+            </Color>
+        </Track>
+        <Track Handle="Scrap 2">
+            <Position Sample="Linear">
+                <Key Time="0" X="0" Y="0" />
+                <Key Time="0.04" X="0" Y="0" />
+                <Key Time="0.08" X="0" Y="0" />
+                <Key Time="0.12" X="0" Y="0" />
+                <Key Time="0.16" X="0" Y="0" />
+                <Key Time="0.2" X="0" Y="0" />
+                <Key Time="0.24" X="0" Y="0" />
+                <Key Time="0.28" X="0" Y="0" />
+                <Key Time="0.32" X="0" Y="0" />
+                <Key Time="0.36" X="0" Y="0" />
+                <Key Time="0.4" X="0" Y="0" />
+                <Key Time="0.44" X="0" Y="0" />
+                <Key Time="0.48" X="0" Y="0" />
+                <Key Time="0.52" X="0" Y="0" />
+                <Key Time="0.56" X="0" Y="0" />
+                <Key Time="0.6" X="0" Y="0" />
+                <Key Time="0.64" X="0" Y="0" />
+                <Key Time="0.68" X="0" Y="0" />
+                <Key Time="0.72" X="0" Y="0" />
+                <Key Time="0.76" X="0" Y="-0.005" />
+                <Key Time="0.8" X="0" Y="-0.02" />
+                <Key Time="0.84" X="0" Y="-0.0351" />
+                <Key Time="0.88" X="0" Y="-0.0501" />
+                <Key Time="0.92" X="0" Y="-0.0651" />
+                <Key Time="0.96" X="0" Y="-0.0801" />
+                <Key Time="1" X="0" Y="-0.0952" />
+                <Key Time="1.04" X="0" Y="-0.1102" />
+                <Key Time="1.08" X="0" Y="-0.1252" />
+                <Key Time="1.12" X="0" Y="-0.1402" />
+                <Key Time="1.16" X="0" Y="-0.1552" />
+                <Key Time="1.2" X="0" Y="-0.1703" />
+                <Key Time="1.24" X="0" Y="-0.1853" />
+                <Key Time="1.28" X="-0.0086" Y="-0.1888" />
+                <Key Time="1.32" X="0.0048" Y="-0.1909" />
+                <Key Time="1.36" X="0.0032" Y="-0.2048" />
+                <Key Time="1.4" X="-0.0084" Y="-0.21" />
+                <Key Time="1.44" X="0.0062" Y="-0.2054" />
+                <Key Time="1.48" X="0.0015" Y="-0.2165" />
+                <Key Time="1.52" X="-0.0079" Y="-0.2358" />
+                <Key Time="1.56" X="0.0073" Y="-0.2427" />
+                <Key Time="1.6" X="-0.0003" Y="-0.2449" />
+                <Key Time="1.64" X="-0.007" Y="-0.2606" />
+                <Key Time="1.68" X="0.0081" Y="-0.2779" />
+                <Key Time="1.72" X="-0.002" Y="-0.2814" />
+                <Key Time="1.76" X="-0.0058" Y="-0.2863" />
+                <Key Time="1.8" X="0.0085" Y="-0.3048" />
+                <Key Time="1.84" X="-0.0037" Y="-0.3188" />
+                <Key Time="1.88" X="-0.0044" Y="-0.3202" />
+                <Key Time="1.92" X="0.0086" Y="-0.3289" />
+                <Key Time="1.96" X="-0.0052" Y="-0.3486" />
+                <Key Time="2" X="-0.0028" Y="-0.3585" />
+                <Key Time="2.04" X="0.0083" Y="-0.3597" />
+                <Key Time="2.08" X="-0.0065" Y="-0.3725" />
+                <Key Time="2.12" X="-0.001" Y="-0.3915" />
+                <Key Time="2.16" X="0.0076" Y="-0.3975" />
+                <Key Time="2.2" X="-0.0075" Y="-0.4002" />
+                <Key Time="2.24" X="0.0008" Y="-0.4167" />
+                <Key Time="2.28" X="0.0067" Y="-0.4333" />
+                <Key Time="2.32" X="-0.0082" Y="-0.4361" />
+                <Key Time="2.36" X="0" Y="-0.4478" />
+                <Key Time="2.4" X="0" Y="-0.4582" />
+                <Key Time="2.44" X="0" Y="0" />
+                <Key Time="2.48" X="0" Y="0" />
+                <Key Time="2.52" X="0" Y="0" />
+                <Key Time="2.56" X="0" Y="0" />
+                <Key Time="2.6" X="0" Y="0" />
+                <Key Time="2.64" X="0" Y="0" />
+                <Key Time="2.68" X="0" Y="0" />
+                <Key Time="2.72" X="0" Y="0" />
+                <Key Time="2.76" X="0" Y="0" />
+                <Key Time="2.8" X="0" Y="0" />
+                <Key Time="2.84" X="0" Y="0" />
+                <Key Time="2.88" X="0" Y="0" />
+                <Key Time="2.92" X="0" Y="0" />
+                <Key Time="2.96" X="0" Y="0" />
+                <Key Time="3" X="0" Y="0" />
+                <Key Time="3.04" X="0" Y="0" />
+                <Key Time="3.08" X="0" Y="0" />
+                <Key Time="3.12" X="0" Y="0" />
+                <Key Time="3.16" X="0" Y="0" />
+                <Key Time="3.2" X="0" Y="0" />
+            </Position>
+            <Rotation Sample="Linear">
+                <Key Time="0" Degrees="0" />
+                <Key Time="0.04" Degrees="0" />
+                <Key Time="0.08" Degrees="0" />
+                <Key Time="0.12" Degrees="0" />
+                <Key Time="0.16" Degrees="0" />
+                <Key Time="0.2" Degrees="0" />
+                <Key Time="0.24" Degrees="0" />
+                <Key Time="0.28" Degrees="0" />
+                <Key Time="0.32" Degrees="0" />
+                <Key Time="0.36" Degrees="0" />
+                <Key Time="0.4" Degrees="0" />
+                <Key Time="0.44" Degrees="0" />
+                <Key Time="0.48" Degrees="0" />
+                <Key Time="0.52" Degrees="0" />
+                <Key Time="0.56" Degrees="0" />
+                <Key Time="0.6" Degrees="0" />
+                <Key Time="0.64" Degrees="0" />
+                <Key Time="0.68" Degrees="0" />
+                <Key Time="0.72" Degrees="0" />
+                <Key Time="0.76" Degrees="-2.295" />
+                <Key Time="0.8" Degrees="-3.4457" />
+                <Key Time="0.84" Degrees="-3.9695" />
+                <Key Time="0.88" Degrees="-3.842" />
+                <Key Time="0.92" Degrees="-3.0692" />
+                <Key Time="0.96" Degrees="-1.687" />
+                <Key Time="1" Degrees="0.24" />
+                <Key Time="1.04" Degrees="2.6221" />
+                <Key Time="1.08" Degrees="5.3482" />
+                <Key Time="1.12" Degrees="8.2912" />
+                <Key Time="1.16" Degrees="11.3138" />
+                <Key Time="1.2" Degrees="14.2752" />
+                <Key Time="1.24" Degrees="17.0373" />
+                <Key Time="1.28" Degrees="19.4712" />
+                <Key Time="1.32" Degrees="21.4636" />
+                <Key Time="1.36" Degrees="22.9215" />
+                <Key Time="1.4" Degrees="23.777" />
+                <Key Time="1.44" Degrees="23.9901" />
+                <Key Time="1.48" Degrees="23.551" />
+                <Key Time="1.52" Degrees="22.48" />
+                <Key Time="1.56" Degrees="20.8272" />
+                <Key Time="1.6" Degrees="18.6696" />
+                <Key Time="1.64" Degrees="16.1078" />
+                <Key Time="1.68" Degrees="13.2613" />
+                <Key Time="1.72" Degrees="10.2627" />
+                <Key Time="1.76" Degrees="7.2518" />
+                <Key Time="1.8" Degrees="4.3691" />
+                <Key Time="1.84" Degrees="1.7488" />
+                <Key Time="1.88" Degrees="-0.4867" />
+                <Key Time="1.92" Degrees="-2.2332" />
+                <Key Time="1.96" Degrees="-3.4095" />
+                <Key Time="2" Degrees="-3.9605" />
+                <Key Time="2.04" Degrees="-3.8606" />
+                <Key Time="2.08" Degrees="-3.1146" />
+                <Key Time="2.12" Degrees="-1.757" />
+                <Key Time="2.16" Degrees="0.1486" />
+                <Key Time="2.2" Degrees="2.5136" />
+                <Key Time="2.24" Degrees="5.2277" />
+                <Key Time="2.28" Degrees="8.1642" />
+                <Key Time="2.32" Degrees="11.1863" />
+                <Key Time="2.36" Degrees="14.1531" />
+                <Key Time="2.4" Degrees="16.9263" />
+                <Key Time="2.44" Degrees="0" />
+                <Key Time="2.48" Degrees="0" />
+                <Key Time="2.52" Degrees="0" />
+                <Key Time="2.56" Degrees="0" />
+                <Key Time="2.6" Degrees="0" />
+                <Key Time="2.64" Degrees="0" />
+                <Key Time="2.68" Degrees="0" />
+                <Key Time="2.72" Degrees="0" />
+                <Key Time="2.76" Degrees="0" />
+                <Key Time="2.8" Degrees="0" />
+                <Key Time="2.84" Degrees="0" />
+                <Key Time="2.88" Degrees="0" />
+                <Key Time="2.92" Degrees="0" />
+                <Key Time="2.96" Degrees="0" />
+                <Key Time="3" Degrees="0" />
+                <Key Time="3.04" Degrees="0" />
+                <Key Time="3.08" Degrees="0" />
+                <Key Time="3.12" Degrees="0" />
+                <Key Time="3.16" Degrees="0" />
+                <Key Time="3.2" Degrees="0" />
+            </Rotation>
+            <Color Sample="Linear">
+                <Key Time="0" A="0" />
+                <Key Time="0.04" A="0" />
+                <Key Time="0.08" A="0" />
+                <Key Time="0.12" A="0" />
+                <Key Time="0.16" A="0" />
+                <Key Time="0.2" A="0" />
+                <Key Time="0.24" A="0" />
+                <Key Time="0.28" A="0" />
+                <Key Time="0.32" A="0" />
+                <Key Time="0.36" A="0" />
+                <Key Time="0.4" A="0" />
+                <Key Time="0.44" A="0" />
+                <Key Time="0.48" A="0" />
+                <Key Time="0.52" A="0" />
+                <Key Time="0.56" A="0" />
+                <Key Time="0.6" A="0" />
+                <Key Time="0.64" A="0" />
+                <Key Time="0.68" A="0" />
+                <Key Time="0.72" A="0" />
+                <Key Time="0.76" A="1" />
+                <Key Time="0.8" A="1" />
+                <Key Time="0.84" A="1" />
+                <Key Time="0.88" A="1" />
+                <Key Time="0.92" A="1" />
+                <Key Time="0.96" A="1" />
+                <Key Time="1" A="1" />
+                <Key Time="1.04" A="1" />
+                <Key Time="1.08" A="1" />
+                <Key Time="1.12" A="1" />
+                <Key Time="1.16" A="1" />
+                <Key Time="1.2" A="1" />
+                <Key Time="1.24" A="1" />
+                <Key Time="1.28" A="1" />
+                <Key Time="1.32" A="1" />
+                <Key Time="1.36" A="1" />
+                <Key Time="1.4" A="1" />
+                <Key Time="1.44" A="1" />
+                <Key Time="1.48" A="1" />
+                <Key Time="1.52" A="1" />
+                <Key Time="1.56" A="1" />
+                <Key Time="1.6" A="1" />
+                <Key Time="1.64" A="1" />
+                <Key Time="1.68" A="1" />
+                <Key Time="1.72" A="1" />
+                <Key Time="1.76" A="1" />
+                <Key Time="1.8" A="1" />
+                <Key Time="1.84" A="1" />
+                <Key Time="1.88" A="1" />
+                <Key Time="1.92" A="1" />
+                <Key Time="1.96" A="1" />
+                <Key Time="2" A="1" />
+                <Key Time="2.04" A="1" />
+                <Key Time="2.08" A="1" />
+                <Key Time="2.12" A="1" />
+                <Key Time="2.16" A="0.9415" />
+                <Key Time="2.2" A="0.7913" />
+                <Key Time="2.24" A="0.641" />
+                <Key Time="2.28" A="0.4908" />
+                <Key Time="2.32" A="0.3405" />
+                <Key Time="2.36" A="0.1903" />
+                <Key Time="2.4" A="0.0401" />
+                <Key Time="2.44" A="0" />
+                <Key Time="2.48" A="0" />
+                <Key Time="2.52" A="0" />
+                <Key Time="2.56" A="0" />
+                <Key Time="2.6" A="0" />
+                <Key Time="2.64" A="0" />
+                <Key Time="2.68" A="0" />
+                <Key Time="2.72" A="0" />
+                <Key Time="2.76" A="0" />
+                <Key Time="2.8" A="0" />
+                <Key Time="2.84" A="0" />
+                <Key Time="2.88" A="0" />
+                <Key Time="2.92" A="0" />
+                <Key Time="2.96" A="0" />
+                <Key Time="3" A="0" />
+                <Key Time="3.04" A="0" />
+                <Key Time="3.08" A="0" />
+                <Key Time="3.12" A="0" />
+                <Key Time="3.16" A="0" />
+                <Key Time="3.2" A="0" />
+            </Color>
+        </Track>
+        <Track Handle="Scrap 3">
+            <Position Sample="Linear">
+                <Key Time="0" X="0.0086" Y="-0.3952" />
+                <Key Time="0.04" X="-0.005" Y="-0.3975" />
+                <Key Time="0.08" X="-0.003" Y="-0.4042" />
+                <Key Time="0.12" X="0.0084" Y="-0.4234" />
+                <Key Time="0.16" X="-0.0063" Y="-0.4355" />
+                <Key Time="0.2" X="0" Y="-0.4409" />
+                <Key Time="0.24" X="0" Y="-0.4513" />
+                <Key Time="0.28" X="0" Y="0" />
+                <Key Time="0.32" X="0" Y="0" />
+                <Key Time="0.36" X="0" Y="0" />
+                <Key Time="0.4" X="0" Y="0" />
+                <Key Time="0.44" X="0" Y="0" />
+                <Key Time="0.48" X="0" Y="0" />
+                <Key Time="0.52" X="0" Y="0" />
+                <Key Time="0.56" X="0" Y="0" />
+                <Key Time="0.6" X="0" Y="0" />
+                <Key Time="0.64" X="0" Y="0" />
+                <Key Time="0.68" X="0" Y="0" />
+                <Key Time="0.72" X="0" Y="0" />
+                <Key Time="0.76" X="0" Y="0" />
+                <Key Time="0.8" X="0" Y="0" />
+                <Key Time="0.84" X="0" Y="0" />
+                <Key Time="0.88" X="0" Y="0" />
+                <Key Time="0.92" X="0" Y="0" />
+                <Key Time="0.96" X="0" Y="0" />
+                <Key Time="1" X="0" Y="0" />
+                <Key Time="1.04" X="0" Y="0" />
+                <Key Time="1.08" X="0" Y="0" />
+                <Key Time="1.12" X="0" Y="0" />
+                <Key Time="1.16" X="0" Y="0" />
+                <Key Time="1.2" X="0" Y="0" />
+                <Key Time="1.24" X="0" Y="0" />
+                <Key Time="1.28" X="0" Y="0" />
+                <Key Time="1.32" X="0" Y="0" />
+                <Key Time="1.36" X="0" Y="0" />
+                <Key Time="1.4" X="0" Y="0" />
+                <Key Time="1.44" X="0" Y="0" />
+                <Key Time="1.48" X="0" Y="0" />
+                <Key Time="1.52" X="0" Y="0" />
+                <Key Time="1.56" X="0" Y="0" />
+                <Key Time="1.6" X="0" Y="0" />
+                <Key Time="1.64" X="0" Y="0" />
+                <Key Time="1.68" X="0" Y="0" />
+                <Key Time="1.72" X="0" Y="0" />
+                <Key Time="1.76" X="0" Y="0" />
+                <Key Time="1.8" X="0" Y="0" />
+                <Key Time="1.84" X="0" Y="-0.01" />
+                <Key Time="1.88" X="0" Y="-0.025" />
+                <Key Time="1.92" X="0" Y="-0.0401" />
+                <Key Time="1.96" X="0" Y="-0.0551" />
+                <Key Time="2" X="0" Y="-0.0701" />
+                <Key Time="2.04" X="0" Y="-0.0851" />
+                <Key Time="2.08" X="0" Y="-0.1002" />
+                <Key Time="2.12" X="0" Y="-0.1152" />
+                <Key Time="2.16" X="0" Y="-0.1302" />
+                <Key Time="2.2" X="0" Y="-0.1452" />
+                <Key Time="2.24" X="0" Y="-0.1603" />
+                <Key Time="2.28" X="0" Y="-0.1753" />
+                <Key Time="2.32" X="-0.0078" Y="-0.1923" />
+                <Key Time="2.36" X="0.0013" Y="-0.1878" />
+                <Key Time="2.4" X="0.0063" Y="-0.195" />
+                <Key Time="2.44" X="-0.0084" Y="-0.2084" />
+                <Key Time="2.48" X="0.003" Y="-0.2086" />
+                <Key Time="2.52" X="0.005" Y="-0.2067" />
+                <Key Time="2.56" X="-0.0086" Y="-0.2233" />
+                <Key Time="2.6" X="0.0046" Y="-0.2399" />
+                <Key Time="2.64" X="0.0034" Y="-0.2427" />
+                <Key Time="2.68" X="-0.0085" Y="-0.2485" />
+                <Key Time="2.72" X="0.006" Y="-0.2674" />
+                <Key Time="2.76" X="0.0018" Y="-0.2804" />
+                <Key Time="2.8" X="-0.008" Y="-0.2816" />
+                <Key Time="2.84" X="0.0071" Y="-0.2914" />
+                <Key Time="2.88" X="0" Y="-0.3111" />
+                <Key Time="2.92" X="-0.0071" Y="-0.3199" />
+                <Key Time="2.96" X="0.008" Y="-0.3213" />
+                <Key Time="3" X="-0.0018" Y="-0.3352" />
+                <Key Time="3.04" X="-0.006" Y="-0.3537" />
+                <Key Time="3.08" X="0.0085" Y="-0.3588" />
+                <Key Time="3.12" X="-0.0035" Y="-0.3621" />
+                <Key Time="3.16" X="-0.0046" Y="-0.3794" />
+                <Key Time="3.2" X="0.0086" Y="-0.3952" />
+            </Position>
+            <Rotation Sample="Linear">
+                <Key Time="0" Degrees="-4.9479" />
+                <Key Time="0.04" Degrees="-1.9756" />
+                <Key Time="0.08" Degrees="0.809" />
+                <Key Time="0.12" Degrees="3.2761" />
+                <Key Time="0.16" Degrees="5.3108" />
+                <Key Time="0.2" Degrees="6.8181" />
+                <Key Time="0.24" Degrees="7.7278" />
+                <Key Time="0.28" Degrees="0" />
+                <Key Time="0.32" Degrees="0" />
+                <Key Time="0.36" Degrees="0" />
+                <Key Time="0.4" Degrees="0" />
+                <Key Time="0.44" Degrees="0" />
+                <Key Time="0.48" Degrees="0" />
+                <Key Time="0.52" Degrees="0" />
+                <Key Time="0.56" Degrees="0" />
+                <Key Time="0.6" Degrees="0" />
+                <Key Time="0.64" Degrees="0" />
+                <Key Time="0.68" Degrees="0" />
+                <Key Time="0.72" Degrees="0" />
+                <Key Time="0.76" Degrees="0" />
+                <Key Time="0.8" Degrees="0" />
+                <Key Time="0.84" Degrees="0" />
+                <Key Time="0.88" Degrees="0" />
+                <Key Time="0.92" Degrees="0" />
+                <Key Time="0.96" Degrees="0" />
+                <Key Time="1" Degrees="0" />
+                <Key Time="1.04" Degrees="0" />
+                <Key Time="1.08" Degrees="0" />
+                <Key Time="1.12" Degrees="0" />
+                <Key Time="1.16" Degrees="0" />
+                <Key Time="1.2" Degrees="0" />
+                <Key Time="1.24" Degrees="0" />
+                <Key Time="1.28" Degrees="0" />
+                <Key Time="1.32" Degrees="0" />
+                <Key Time="1.36" Degrees="0" />
+                <Key Time="1.4" Degrees="0" />
+                <Key Time="1.44" Degrees="0" />
+                <Key Time="1.48" Degrees="0" />
+                <Key Time="1.52" Degrees="0" />
+                <Key Time="1.56" Degrees="0" />
+                <Key Time="1.6" Degrees="0" />
+                <Key Time="1.64" Degrees="0" />
+                <Key Time="1.68" Degrees="0" />
+                <Key Time="1.72" Degrees="0" />
+                <Key Time="1.76" Degrees="0" />
+                <Key Time="1.8" Degrees="0" />
+                <Key Time="1.84" Degrees="-17.7606" />
+                <Key Time="1.88" Degrees="-15.856" />
+                <Key Time="1.92" Degrees="-13.4919" />
+                <Key Time="1.96" Degrees="-10.7785" />
+                <Key Time="2" Degrees="-7.8423" />
+                <Key Time="2.04" Degrees="-4.8202" />
+                <Key Time="2.08" Degrees="-1.8532" />
+                <Key Time="2.12" Degrees="0.9206" />
+                <Key Time="2.16" Degrees="3.3717" />
+                <Key Time="2.2" Degrees="5.3858" />
+                <Key Time="2.24" Degrees="6.8691" />
+                <Key Time="2.28" Degrees="7.7524" />
+                <Key Time="2.32" Degrees="7.9945" />
+                <Key Time="2.36" Degrees="7.5842" />
+                <Key Time="2.4" Degrees="6.5405" />
+                <Key Time="2.44" Degrees="4.9121" />
+                <Key Time="2.48" Degrees="2.7749" />
+                <Key Time="2.52" Degrees="0.2287" />
+                <Key Time="2.56" Degrees="-2.608" />
+                <Key Time="2.6" Degrees="-5.6028" />
+                <Key Time="2.64" Degrees="-8.6161" />
+                <Key Time="2.68" Degrees="-11.5074" />
+                <Key Time="2.72" Degrees="-14.142" />
+                <Key Time="2.76" Degrees="-16.397" />
+                <Key Time="2.8" Degrees="-18.1672" />
+                <Key Time="2.84" Degrees="-19.3702" />
+                <Key Time="2.88" Degrees="-19.9498" />
+                <Key Time="2.92" Degrees="-19.879" />
+                <Key Time="2.96" Degrees="-19.1611" />
+                <Key Time="3" Degrees="-17.8296" />
+                <Key Time="3.04" Degrees="-15.9465" />
+                <Key Time="3.08" Degrees="-13.5998" />
+                <Key Time="3.12" Degrees="-10.8987" />
+                <Key Time="3.16" Degrees="-7.9692" />
+                <Key Time="3.2" Degrees="-4.9479" />
+            </Rotation>
+            <Color Sample="Linear">
+                <Key Time="0" A="1" />
+                <Key Time="0.04" A="0.8914" />
+                <Key Time="0.08" A="0.7412" />
+                <Key Time="0.12" A="0.5909" />
+                <Key Time="0.16" A="0.4407" />
+                <Key Time="0.2" A="0.2905" />
+                <Key Time="0.24" A="0.1402" />
+                <Key Time="0.28" A="0" />
+                <Key Time="0.32" A="0" />
+                <Key Time="0.36" A="0" />
+                <Key Time="0.4" A="0" />
+                <Key Time="0.44" A="0" />
+                <Key Time="0.48" A="0" />
+                <Key Time="0.52" A="0" />
+                <Key Time="0.56" A="0" />
+                <Key Time="0.6" A="0" />
+                <Key Time="0.64" A="0" />
+                <Key Time="0.68" A="0" />
+                <Key Time="0.72" A="0" />
+                <Key Time="0.76" A="0" />
+                <Key Time="0.8" A="0" />
+                <Key Time="0.84" A="0" />
+                <Key Time="0.88" A="0" />
+                <Key Time="0.92" A="0" />
+                <Key Time="0.96" A="0" />
+                <Key Time="1" A="0" />
+                <Key Time="1.04" A="0" />
+                <Key Time="1.08" A="0" />
+                <Key Time="1.12" A="0" />
+                <Key Time="1.16" A="0" />
+                <Key Time="1.2" A="0" />
+                <Key Time="1.24" A="0" />
+                <Key Time="1.28" A="0" />
+                <Key Time="1.32" A="0" />
+                <Key Time="1.36" A="0" />
+                <Key Time="1.4" A="0" />
+                <Key Time="1.44" A="0" />
+                <Key Time="1.48" A="0" />
+                <Key Time="1.52" A="0" />
+                <Key Time="1.56" A="0" />
+                <Key Time="1.6" A="0" />
+                <Key Time="1.64" A="0" />
+                <Key Time="1.68" A="0" />
+                <Key Time="1.72" A="0" />
+                <Key Time="1.76" A="0" />
+                <Key Time="1.8" A="0" />
+                <Key Time="1.84" A="1" />
+                <Key Time="1.88" A="1" />
+                <Key Time="1.92" A="1" />
+                <Key Time="1.96" A="1" />
+                <Key Time="2" A="1" />
+                <Key Time="2.04" A="1" />
+                <Key Time="2.08" A="1" />
+                <Key Time="2.12" A="1" />
+                <Key Time="2.16" A="1" />
+                <Key Time="2.2" A="1" />
+                <Key Time="2.24" A="1" />
+                <Key Time="2.28" A="1" />
+                <Key Time="2.32" A="1" />
+                <Key Time="2.36" A="1" />
+                <Key Time="2.4" A="1" />
+                <Key Time="2.44" A="1" />
+                <Key Time="2.48" A="1" />
+                <Key Time="2.52" A="1" />
+                <Key Time="2.56" A="1" />
+                <Key Time="2.6" A="1" />
+                <Key Time="2.64" A="1" />
+                <Key Time="2.68" A="1" />
+                <Key Time="2.72" A="1" />
+                <Key Time="2.76" A="1" />
+                <Key Time="2.8" A="1" />
+                <Key Time="2.84" A="1" />
+                <Key Time="2.88" A="1" />
+                <Key Time="2.92" A="1" />
+                <Key Time="2.96" A="1" />
+                <Key Time="3" A="1" />
+                <Key Time="3.04" A="1" />
+                <Key Time="3.08" A="1" />
+                <Key Time="3.12" A="1" />
+                <Key Time="3.16" A="1" />
+                <Key Time="3.2" A="1" />
+            </Color>
+        </Track>
+        <Track Handle="Shard 1">
+            <Position Sample="Linear">
+                <Key Time="0" X="0" Y="0" />
+                <Key Time="0.04" X="0" Y="0" />
+                <Key Time="0.08" X="0" Y="0" />
+                <Key Time="0.12" X="0" Y="0" />
+                <Key Time="0.16" X="0" Y="-0.2422" />
+                <Key Time="0.2" X="-0.015" Y="-0.2055" />
+                <Key Time="0.24" X="-0.0299" Y="-0.1788" />
+                <Key Time="0.28" X="-0.0449" Y="-0.1621" />
+                <Key Time="0.32" X="-0.0599" Y="-0.1554" />
+                <Key Time="0.36" X="-0.0749" Y="-0.1586" />
+                <Key Time="0.4" X="-0.0898" Y="-0.1719" />
+                <Key Time="0.44" X="-0.1048" Y="-0.1951" />
+                <Key Time="0.48" X="-0.1198" Y="-0.2283" />
+                <Key Time="0.52" X="-0.1348" Y="-0.2715" />
+                <Key Time="0.56" X="-0.1497" Y="-0.3247" />
+                <Key Time="0.6" X="-0.1647" Y="-0.3878" />
+                <Key Time="0.64" X="0" Y="0" />
+                <Key Time="0.68" X="0" Y="0" />
+                <Key Time="0.72" X="0" Y="0" />
+                <Key Time="0.76" X="0" Y="0" />
+                <Key Time="0.8" X="0" Y="0" />
+                <Key Time="0.84" X="0" Y="0" />
+                <Key Time="0.88" X="0" Y="0" />
+                <Key Time="0.92" X="0" Y="0" />
+                <Key Time="0.96" X="0" Y="-0.2422" />
+                <Key Time="1" X="-0.0189" Y="-0.2112" />
+                <Key Time="1.04" X="-0.0378" Y="-0.1892" />
+                <Key Time="1.08" X="-0.0566" Y="-0.1762" />
+                <Key Time="1.12" X="-0.0755" Y="-0.172" />
+                <Key Time="1.16" X="-0.0944" Y="-0.1769" />
+                <Key Time="1.2" X="-0.1133" Y="-0.1906" />
+                <Key Time="1.24" X="-0.1322" Y="-0.2133" />
+                <Key Time="1.28" X="-0.151" Y="-0.245" />
+                <Key Time="1.32" X="-0.1699" Y="-0.2855" />
+                <Key Time="1.36" X="-0.1888" Y="-0.3351" />
+                <Key Time="1.4" X="-0.2077" Y="-0.3935" />
+                <Key Time="1.44" X="0" Y="0" />
+                <Key Time="1.48" X="0" Y="0" />
+                <Key Time="1.52" X="0" Y="0" />
+                <Key Time="1.56" X="0" Y="0" />
+                <Key Time="1.6" X="0" Y="0" />
+                <Key Time="1.64" X="0" Y="0" />
+                <Key Time="1.68" X="0" Y="0" />
+                <Key Time="1.72" X="0" Y="0" />
+                <Key Time="1.76" X="-0.0099" Y="-0.2105" />
+                <Key Time="1.8" X="-0.0223" Y="-0.1802" />
+                <Key Time="1.84" X="-0.0346" Y="-0.1602" />
+                <Key Time="1.88" X="-0.047" Y="-0.1505" />
+                <Key Time="1.92" X="-0.0594" Y="-0.1512" />
+                <Key Time="1.96" X="-0.0717" Y="-0.1622" />
+                <Key Time="2" X="-0.0841" Y="-0.1835" />
+                <Key Time="2.04" X="-0.0965" Y="-0.2152" />
+                <Key Time="2.08" X="-0.1089" Y="-0.2572" />
+                <Key Time="2.12" X="-0.1212" Y="-0.3095" />
+                <Key Time="2.16" X="-0.1336" Y="-0.3721" />
+                <Key Time="2.2" X="-0.146" Y="-0.4451" />
+                <Key Time="2.24" X="0" Y="0" />
+                <Key Time="2.28" X="0" Y="0" />
+                <Key Time="2.32" X="0" Y="0" />
+                <Key Time="2.36" X="0" Y="0" />
+                <Key Time="2.4" X="0" Y="0" />
+                <Key Time="2.44" X="0" Y="0" />
+                <Key Time="2.48" X="0" Y="0" />
+                <Key Time="2.52" X="-0.0098" Y="-0.2154" />
+                <Key Time="2.56" X="-0.026" Y="-0.1796" />
+                <Key Time="2.6" X="-0.0423" Y="-0.1549" />
+                <Key Time="2.64" X="-0.0586" Y="-0.1411" />
+                <Key Time="2.68" X="-0.0749" Y="-0.1384" />
+                <Key Time="2.72" X="-0.0911" Y="-0.1467" />
+                <Key Time="2.76" X="-0.1074" Y="-0.166" />
+                <Key Time="2.8" X="-0.1237" Y="-0.1964" />
+                <Key Time="2.84" X="-0.14" Y="-0.2378" />
+                <Key Time="2.88" X="-0.1562" Y="-0.2902" />
+                <Key Time="2.92" X="-0.1725" Y="-0.3536" />
+                <Key Time="2.96" X="-0.1888" Y="-0.4281" />
+                <Key Time="3" X="0" Y="0" />
+                <Key Time="3.04" X="0" Y="0" />
+                <Key Time="3.08" X="0" Y="0" />
+                <Key Time="3.12" X="0" Y="0" />
+                <Key Time="3.16" X="0" Y="0" />
+                <Key Time="3.2" X="0" Y="0" />
+            </Position>
+            <Rotation Sample="Linear">
+                <Key Time="0" Degrees="0" />
+                <Key Time="0.04" Degrees="0" />
+                <Key Time="0.08" Degrees="0" />
+                <Key Time="0.12" Degrees="0" />
+                <Key Time="0.16" Degrees="0" />
+                <Key Time="0.2" Degrees="-25" />
+                <Key Time="0.24" Degrees="-50" />
+                <Key Time="0.28" Degrees="-75" />
+                <Key Time="0.32" Degrees="-100" />
+                <Key Time="0.36" Degrees="-125" />
+                <Key Time="0.4" Degrees="-150" />
+                <Key Time="0.44" Degrees="-175" />
+                <Key Time="0.48" Degrees="-200" />
+                <Key Time="0.52" Degrees="-225" />
+                <Key Time="0.56" Degrees="-250" />
+                <Key Time="0.6" Degrees="-275" />
+                <Key Time="0.64" Degrees="0" />
+                <Key Time="0.68" Degrees="0" />
+                <Key Time="0.72" Degrees="0" />
+                <Key Time="0.76" Degrees="0" />
+                <Key Time="0.8" Degrees="0" />
+                <Key Time="0.84" Degrees="0" />
+                <Key Time="0.88" Degrees="0" />
+                <Key Time="0.92" Degrees="0" />
+                <Key Time="0.96" Degrees="0" />
+                <Key Time="1" Degrees="-25" />
+                <Key Time="1.04" Degrees="-50" />
+                <Key Time="1.08" Degrees="-75" />
+                <Key Time="1.12" Degrees="-100" />
+                <Key Time="1.16" Degrees="-125" />
+                <Key Time="1.2" Degrees="-150" />
+                <Key Time="1.24" Degrees="-175" />
+                <Key Time="1.28" Degrees="-200" />
+                <Key Time="1.32" Degrees="-225" />
+                <Key Time="1.36" Degrees="-250" />
+                <Key Time="1.4" Degrees="-275" />
+                <Key Time="1.44" Degrees="0" />
+                <Key Time="1.48" Degrees="0" />
+                <Key Time="1.52" Degrees="0" />
+                <Key Time="1.56" Degrees="0" />
+                <Key Time="1.6" Degrees="0" />
+                <Key Time="1.64" Degrees="0" />
+                <Key Time="1.68" Degrees="0" />
+                <Key Time="1.72" Degrees="0" />
+                <Key Time="1.76" Degrees="-20" />
+                <Key Time="1.8" Degrees="-45" />
+                <Key Time="1.84" Degrees="-70" />
+                <Key Time="1.88" Degrees="-95" />
+                <Key Time="1.92" Degrees="-120" />
+                <Key Time="1.96" Degrees="-145" />
+                <Key Time="2" Degrees="-170" />
+                <Key Time="2.04" Degrees="-195" />
+                <Key Time="2.08" Degrees="-220" />
+                <Key Time="2.12" Degrees="-245" />
+                <Key Time="2.16" Degrees="-270" />
+                <Key Time="2.2" Degrees="-295" />
+                <Key Time="2.24" Degrees="0" />
+                <Key Time="2.28" Degrees="0" />
+                <Key Time="2.32" Degrees="0" />
+                <Key Time="2.36" Degrees="0" />
+                <Key Time="2.4" Degrees="0" />
+                <Key Time="2.44" Degrees="0" />
+                <Key Time="2.48" Degrees="0" />
+                <Key Time="2.52" Degrees="-15" />
+                <Key Time="2.56" Degrees="-40" />
+                <Key Time="2.6" Degrees="-65" />
+                <Key Time="2.64" Degrees="-90" />
+                <Key Time="2.68" Degrees="-115" />
+                <Key Time="2.72" Degrees="-140" />
+                <Key Time="2.76" Degrees="-165" />
+                <Key Time="2.8" Degrees="-190" />
+                <Key Time="2.84" Degrees="-215" />
+                <Key Time="2.88" Degrees="-240" />
+                <Key Time="2.92" Degrees="-265" />
+                <Key Time="2.96" Degrees="-290" />
+                <Key Time="3" Degrees="0" />
+                <Key Time="3.04" Degrees="0" />
+                <Key Time="3.08" Degrees="0" />
+                <Key Time="3.12" Degrees="0" />
+                <Key Time="3.16" Degrees="0" />
+                <Key Time="3.2" Degrees="0" />
+            </Rotation>
+            <Color Sample="Linear">
+                <Key Time="0" A="0" />
+                <Key Time="0.04" A="0" />
+                <Key Time="0.08" A="0" />
+                <Key Time="0.12" A="0" />
+                <Key Time="0.16" A="0" />
+                <Key Time="0.2" A="0.6667" />
+                <Key Time="0.24" A="1" />
+                <Key Time="0.28" A="1" />
+                <Key Time="0.32" A="1" />
+                <Key Time="0.36" A="1" />
+                <Key Time="0.4" A="1" />
+                <Key Time="0.44" A="1" />
+                <Key Time="0.48" A="1" />
+                <Key Time="0.52" A="1" />
+                <Key Time="0.56" A="0.8333" />
+                <Key Time="0.6" A="0.4167" />
+                <Key Time="0.64" A="0" />
+                <Key Time="0.68" A="0" />
+                <Key Time="0.72" A="0" />
+                <Key Time="0.76" A="0" />
+                <Key Time="0.8" A="0" />
+                <Key Time="0.84" A="0" />
+                <Key Time="0.88" A="0" />
+                <Key Time="0.92" A="0" />
+                <Key Time="0.96" A="0" />
+                <Key Time="1" A="0.6667" />
+                <Key Time="1.04" A="1" />
+                <Key Time="1.08" A="1" />
+                <Key Time="1.12" A="1" />
+                <Key Time="1.16" A="1" />
+                <Key Time="1.2" A="1" />
+                <Key Time="1.24" A="1" />
+                <Key Time="1.28" A="1" />
+                <Key Time="1.32" A="1" />
+                <Key Time="1.36" A="0.8333" />
+                <Key Time="1.4" A="0.4167" />
+                <Key Time="1.44" A="0" />
+                <Key Time="1.48" A="0" />
+                <Key Time="1.52" A="0" />
+                <Key Time="1.56" A="0" />
+                <Key Time="1.6" A="0" />
+                <Key Time="1.64" A="0" />
+                <Key Time="1.68" A="0" />
+                <Key Time="1.72" A="0" />
+                <Key Time="1.76" A="0.5333" />
+                <Key Time="1.8" A="1" />
+                <Key Time="1.84" A="1" />
+                <Key Time="1.88" A="1" />
+                <Key Time="1.92" A="1" />
+                <Key Time="1.96" A="1" />
+                <Key Time="2" A="1" />
+                <Key Time="2.04" A="1" />
+                <Key Time="2.08" A="1" />
+                <Key Time="2.12" A="0.9167" />
+                <Key Time="2.16" A="0.5" />
+                <Key Time="2.2" A="0.0833" />
+                <Key Time="2.24" A="0" />
+                <Key Time="2.28" A="0" />
+                <Key Time="2.32" A="0" />
+                <Key Time="2.36" A="0" />
+                <Key Time="2.4" A="0" />
+                <Key Time="2.44" A="0" />
+                <Key Time="2.48" A="0" />
+                <Key Time="2.52" A="0.4" />
+                <Key Time="2.56" A="1" />
+                <Key Time="2.6" A="1" />
+                <Key Time="2.64" A="1" />
+                <Key Time="2.68" A="1" />
+                <Key Time="2.72" A="1" />
+                <Key Time="2.76" A="1" />
+                <Key Time="2.8" A="1" />
+                <Key Time="2.84" A="1" />
+                <Key Time="2.88" A="1" />
+                <Key Time="2.92" A="0.5833" />
+                <Key Time="2.96" A="0.1667" />
+                <Key Time="3" A="0" />
+                <Key Time="3.04" A="0" />
+                <Key Time="3.08" A="0" />
+                <Key Time="3.12" A="0" />
+                <Key Time="3.16" A="0" />
+                <Key Time="3.2" A="0" />
+            </Color>
+        </Track>
+        <Track Handle="Shard 2">
+            <Position Sample="Linear">
+                <Key Time="0" X="0.0938" Y="-0.2339" />
+                <Key Time="0.04" X="0.1055" Y="-0.2762" />
+                <Key Time="0.08" X="0.1172" Y="-0.3281" />
+                <Key Time="0.12" X="0.1289" Y="-0.3897" />
+                <Key Time="0.16" X="0" Y="0" />
+                <Key Time="0.2" X="0" Y="0" />
+                <Key Time="0.24" X="0" Y="0" />
+                <Key Time="0.28" X="0" Y="0" />
+                <Key Time="0.32" X="0" Y="0" />
+                <Key Time="0.36" X="0" Y="0" />
+                <Key Time="0.4" X="0" Y="0" />
+                <Key Time="0.44" X="0" Y="0" />
+                <Key Time="0.48" X="0" Y="0" />
+                <Key Time="0.52" X="0" Y="0" />
+                <Key Time="0.56" X="0.0052" Y="-0.2247" />
+                <Key Time="0.6" X="0.0182" Y="-0.1885" />
+                <Key Time="0.64" X="0.0312" Y="-0.1629" />
+                <Key Time="0.68" X="0.0443" Y="-0.1481" />
+                <Key Time="0.72" X="0.0573" Y="-0.1439" />
+                <Key Time="0.76" X="0.0703" Y="-0.1504" />
+                <Key Time="0.8" X="0.0833" Y="-0.1675" />
+                <Key Time="0.84" X="0.0964" Y="-0.1954" />
+                <Key Time="0.88" X="0.1094" Y="-0.2339" />
+                <Key Time="0.92" X="0.1224" Y="-0.2831" />
+                <Key Time="0.96" X="0.1354" Y="-0.3429" />
+                <Key Time="1" X="0.1484" Y="-0.4135" />
+                <Key Time="1.04" X="0" Y="0" />
+                <Key Time="1.08" X="0" Y="0" />
+                <Key Time="1.12" X="0" Y="0" />
+                <Key Time="1.16" X="0" Y="0" />
+                <Key Time="1.2" X="0" Y="0" />
+                <Key Time="1.24" X="0" Y="0" />
+                <Key Time="1.28" X="0" Y="0" />
+                <Key Time="1.32" X="0.0034" Y="-0.2328" />
+                <Key Time="1.36" X="0.0203" Y="-0.1926" />
+                <Key Time="1.4" X="0.0372" Y="-0.1634" />
+                <Key Time="1.44" X="0.0542" Y="-0.1453" />
+                <Key Time="1.48" X="0.0711" Y="-0.1382" />
+                <Key Time="1.52" X="0.088" Y="-0.1421" />
+                <Key Time="1.56" X="0.1049" Y="-0.157" />
+                <Key Time="1.6" X="0.1219" Y="-0.1829" />
+                <Key Time="1.64" X="0.1388" Y="-0.2199" />
+                <Key Time="1.68" X="0.1557" Y="-0.2679" />
+                <Key Time="1.72" X="0.1727" Y="-0.3269" />
+                <Key Time="1.76" X="0.1896" Y="-0.397" />
+                <Key Time="1.8" X="0" Y="0" />
+                <Key Time="1.84" X="0" Y="0" />
+                <Key Time="1.88" X="0" Y="0" />
+                <Key Time="1.92" X="0" Y="0" />
+                <Key Time="1.96" X="0" Y="0" />
+                <Key Time="2" X="0" Y="0" />
+                <Key Time="2.04" X="0" Y="0" />
+                <Key Time="2.08" X="0" Y="0" />
+                <Key Time="2.12" X="0.0039" Y="-0.2353" />
+                <Key Time="2.16" X="0.0234" Y="-0.2061" />
+                <Key Time="2.2" X="0.043" Y="-0.1859" />
+                <Key Time="2.24" X="0.0625" Y="-0.1746" />
+                <Key Time="2.28" X="0.082" Y="-0.1723" />
+                <Key Time="2.32" X="0.1016" Y="-0.1789" />
+                <Key Time="2.36" X="0.1211" Y="-0.1944" />
+                <Key Time="2.4" X="0.1406" Y="-0.2189" />
+                <Key Time="2.44" X="0.1602" Y="-0.2524" />
+                <Key Time="2.48" X="0.1797" Y="-0.2947" />
+                <Key Time="2.52" X="0.1992" Y="-0.346" />
+                <Key Time="2.56" X="0.2188" Y="-0.4063" />
+                <Key Time="2.6" X="0" Y="0" />
+                <Key Time="2.64" X="0" Y="0" />
+                <Key Time="2.68" X="0" Y="0" />
+                <Key Time="2.72" X="0" Y="0" />
+                <Key Time="2.76" X="0" Y="0" />
+                <Key Time="2.8" X="0" Y="0" />
+                <Key Time="2.84" X="0" Y="0" />
+                <Key Time="2.88" X="0" Y="-0.2422" />
+                <Key Time="2.92" X="0.0117" Y="-0.2074" />
+                <Key Time="2.96" X="0.0234" Y="-0.1823" />
+                <Key Time="3" X="0.0352" Y="-0.1668" />
+                <Key Time="3.04" X="0.0469" Y="-0.1609" />
+                <Key Time="3.08" X="0.0586" Y="-0.1647" />
+                <Key Time="3.12" X="0.0703" Y="-0.1781" />
+                <Key Time="3.16" X="0.082" Y="-0.2012" />
+                <Key Time="3.2" X="0.0938" Y="-0.2339" />
+            </Position>
+            <Rotation Sample="Linear">
+                <Key Time="0" Degrees="-200" />
+                <Key Time="0.04" Degrees="-225" />
+                <Key Time="0.08" Degrees="-250" />
+                <Key Time="0.12" Degrees="-275" />
+                <Key Time="0.16" Degrees="0" />
+                <Key Time="0.2" Degrees="0" />
+                <Key Time="0.24" Degrees="0" />
+                <Key Time="0.28" Degrees="0" />
+                <Key Time="0.32" Degrees="0" />
+                <Key Time="0.36" Degrees="0" />
+                <Key Time="0.4" Degrees="0" />
+                <Key Time="0.44" Degrees="0" />
+                <Key Time="0.48" Degrees="0" />
+                <Key Time="0.52" Degrees="0" />
+                <Key Time="0.56" Degrees="-10" />
+                <Key Time="0.6" Degrees="-35" />
+                <Key Time="0.64" Degrees="-60" />
+                <Key Time="0.68" Degrees="-85" />
+                <Key Time="0.72" Degrees="-110" />
+                <Key Time="0.76" Degrees="-135" />
+                <Key Time="0.8" Degrees="-160" />
+                <Key Time="0.84" Degrees="-185" />
+                <Key Time="0.88" Degrees="-210" />
+                <Key Time="0.92" Degrees="-235" />
+                <Key Time="0.96" Degrees="-260" />
+                <Key Time="1" Degrees="-285" />
+                <Key Time="1.04" Degrees="0" />
+                <Key Time="1.08" Degrees="0" />
+                <Key Time="1.12" Degrees="0" />
+                <Key Time="1.16" Degrees="0" />
+                <Key Time="1.2" Degrees="0" />
+                <Key Time="1.24" Degrees="0" />
+                <Key Time="1.28" Degrees="0" />
+                <Key Time="1.32" Degrees="-5" />
+                <Key Time="1.36" Degrees="-30" />
+                <Key Time="1.4" Degrees="-55" />
+                <Key Time="1.44" Degrees="-80" />
+                <Key Time="1.48" Degrees="-105" />
+                <Key Time="1.52" Degrees="-130" />
+                <Key Time="1.56" Degrees="-155" />
+                <Key Time="1.6" Degrees="-180" />
+                <Key Time="1.64" Degrees="-205" />
+                <Key Time="1.68" Degrees="-230" />
+                <Key Time="1.72" Degrees="-255" />
+                <Key Time="1.76" Degrees="-280" />
+                <Key Time="1.8" Degrees="0" />
+                <Key Time="1.84" Degrees="0" />
+                <Key Time="1.88" Degrees="0" />
+                <Key Time="1.92" Degrees="0" />
+                <Key Time="1.96" Degrees="0" />
+                <Key Time="2" Degrees="0" />
+                <Key Time="2.04" Degrees="0" />
+                <Key Time="2.08" Degrees="0" />
+                <Key Time="2.12" Degrees="-5" />
+                <Key Time="2.16" Degrees="-30" />
+                <Key Time="2.2" Degrees="-55" />
+                <Key Time="2.24" Degrees="-80" />
+                <Key Time="2.28" Degrees="-105" />
+                <Key Time="2.32" Degrees="-130" />
+                <Key Time="2.36" Degrees="-155" />
+                <Key Time="2.4" Degrees="-180" />
+                <Key Time="2.44" Degrees="-205" />
+                <Key Time="2.48" Degrees="-230" />
+                <Key Time="2.52" Degrees="-255" />
+                <Key Time="2.56" Degrees="-280" />
+                <Key Time="2.6" Degrees="0" />
+                <Key Time="2.64" Degrees="0" />
+                <Key Time="2.68" Degrees="0" />
+                <Key Time="2.72" Degrees="0" />
+                <Key Time="2.76" Degrees="0" />
+                <Key Time="2.8" Degrees="0" />
+                <Key Time="2.84" Degrees="0" />
+                <Key Time="2.88" Degrees="0" />
+                <Key Time="2.92" Degrees="-25" />
+                <Key Time="2.96" Degrees="-50" />
+                <Key Time="3" Degrees="-75" />
+                <Key Time="3.04" Degrees="-100" />
+                <Key Time="3.08" Degrees="-125" />
+                <Key Time="3.12" Degrees="-150" />
+                <Key Time="3.16" Degrees="-175" />
+                <Key Time="3.2" Degrees="-200" />
+            </Rotation>
+            <Color Sample="Linear">
+                <Key Time="0" A="1" />
+                <Key Time="0.04" A="1" />
+                <Key Time="0.08" A="0.8333" />
+                <Key Time="0.12" A="0.4167" />
+                <Key Time="0.16" A="0" />
+                <Key Time="0.2" A="0" />
+                <Key Time="0.24" A="0" />
+                <Key Time="0.28" A="0" />
+                <Key Time="0.32" A="0" />
+                <Key Time="0.36" A="0" />
+                <Key Time="0.4" A="0" />
+                <Key Time="0.44" A="0" />
+                <Key Time="0.48" A="0" />
+                <Key Time="0.52" A="0" />
+                <Key Time="0.56" A="0.2667" />
+                <Key Time="0.6" A="0.9333" />
+                <Key Time="0.64" A="1" />
+                <Key Time="0.68" A="1" />
+                <Key Time="0.72" A="1" />
+                <Key Time="0.76" A="1" />
+                <Key Time="0.8" A="1" />
+                <Key Time="0.84" A="1" />
+                <Key Time="0.88" A="1" />
+                <Key Time="0.92" A="1" />
+                <Key Time="0.96" A="0.6667" />
+                <Key Time="1" A="0.25" />
+                <Key Time="1.04" A="0" />
+                <Key Time="1.08" A="0" />
+                <Key Time="1.12" A="0" />
+                <Key Time="1.16" A="0" />
+                <Key Time="1.2" A="0" />
+                <Key Time="1.24" A="0" />
+                <Key Time="1.28" A="0" />
+                <Key Time="1.32" A="0.1333" />
+                <Key Time="1.36" A="0.8" />
+                <Key Time="1.4" A="1" />
+                <Key Time="1.44" A="1" />
+                <Key Time="1.48" A="1" />
+                <Key Time="1.52" A="1" />
+                <Key Time="1.56" A="1" />
+                <Key Time="1.6" A="1" />
+                <Key Time="1.64" A="1" />
+                <Key Time="1.68" A="1" />
+                <Key Time="1.72" A="0.75" />
+                <Key Time="1.76" A="0.3333" />
+                <Key Time="1.8" A="0" />
+                <Key Time="1.84" A="0" />
+                <Key Time="1.88" A="0" />
+                <Key Time="1.92" A="0" />
+                <Key Time="1.96" A="0" />
+                <Key Time="2" A="0" />
+                <Key Time="2.04" A="0" />
+                <Key Time="2.08" A="0" />
+                <Key Time="2.12" A="0.1333" />
+                <Key Time="2.16" A="0.8" />
+                <Key Time="2.2" A="1" />
+                <Key Time="2.24" A="1" />
+                <Key Time="2.28" A="1" />
+                <Key Time="2.32" A="1" />
+                <Key Time="2.36" A="1" />
+                <Key Time="2.4" A="1" />
+                <Key Time="2.44" A="1" />
+                <Key Time="2.48" A="1" />
+                <Key Time="2.52" A="0.75" />
+                <Key Time="2.56" A="0.3333" />
+                <Key Time="2.6" A="0" />
+                <Key Time="2.64" A="0" />
+                <Key Time="2.68" A="0" />
+                <Key Time="2.72" A="0" />
+                <Key Time="2.76" A="0" />
+                <Key Time="2.8" A="0" />
+                <Key Time="2.84" A="0" />
+                <Key Time="2.88" A="0" />
+                <Key Time="2.92" A="0.6667" />
+                <Key Time="2.96" A="1" />
+                <Key Time="3" A="1" />
+                <Key Time="3.04" A="1" />
+                <Key Time="3.08" A="1" />
+                <Key Time="3.12" A="1" />
+                <Key Time="3.16" A="1" />
+                <Key Time="3.2" A="1" />
+            </Color>
+        </Track>
+    </AnimationClip>
+    <AnimationClip Id="ReclaimerRattle" Duration="0.32" Loop="false">
+        <Track Handle="Hopper">
+            <Position Sample="Linear">
+                <Key Time="0" X="0" Y="0" />
+                <Key Time="0.02" X="0.0039" Y="0.0015" />
+                <Key Time="0.04" X="0.0039" Y="0.0028" />
+                <Key Time="0.06" X="0.0039" Y="0.0036" />
+                <Key Time="0.08" X="0" Y="0.0039" />
+                <Key Time="0.1" X="-0.0039" Y="0.0036" />
+                <Key Time="0.12" X="-0.0039" Y="0.0028" />
+                <Key Time="0.14" X="-0.0039" Y="0.0015" />
+                <Key Time="0.16" X="0" Y="0" />
+                <Key Time="0.18" X="0.0039" Y="0.0015" />
+                <Key Time="0.2" X="0.0039" Y="0.0028" />
+                <Key Time="0.22" X="0.0039" Y="0.0036" />
+                <Key Time="0.24" X="0" Y="0.0039" />
+                <Key Time="0.26" X="-0.0039" Y="0.0036" />
+                <Key Time="0.28" X="-0.0039" Y="0.0028" />
+                <Key Time="0.3" X="-0.0039" Y="0.0015" />
+                <Key Time="0.32" X="0" Y="0" />
+            </Position>
+        </Track>
+    </AnimationClip>
+    <AnimationClip Id="ReclaimerScrap" Duration="0.05" Loop="false">
+        <Track Handle="Scrap 1">
+            <Enabled>
+                <Key Time="0" Enabled="false" />
+                <Key Time="0.05" Enabled="true" />
+            </Enabled>
+        </Track>
+        <Track Handle="Scrap 2">
+            <Enabled>
+                <Key Time="0" Enabled="false" />
+                <Key Time="0.05" Enabled="true" />
+            </Enabled>
+        </Track>
+        <Track Handle="Scrap 3">
+            <Enabled>
+                <Key Time="0" Enabled="false" />
+                <Key Time="0.05" Enabled="true" />
+            </Enabled>
+        </Track>
+        <Track Handle="Shard 1">
+            <Enabled>
+                <Key Time="0" Enabled="false" />
+                <Key Time="0.05" Enabled="true" />
+            </Enabled>
+        </Track>
+        <Track Handle="Shard 2">
+            <Enabled>
+                <Key Time="0" Enabled="false" />
+                <Key Time="0.05" Enabled="true" />
+            </Enabled>
+        </Track>
+    </AnimationClip>
+
+    <Reclaimer Id="Reclaimer.Machine" Skill="Salvage" Tier="2" Category="Device" WorkSpeed="1" Slots="6">
+        <RunningSignalRef Id="Running" />
+        <Exclude Rule="Block" />
+        <Exclude Rule="Devices" />
+        <Exclude Rule="Furniture" />
+        <Placement Rule="FrameBelow" />
+        <BasePowerUsage Value="2" />
+        <ActivePowerUsage Value="10" />
+        <DisplayName Value="Reclaimer" />
+        <PrefabSummary>Shreds crafted gear, ammunition and materials, and gives back part of what they were made of. Right-click an item and choose Reclaim. A better Salvage skill gets more back. Needs power.</PrefabSummary>
+        <Sprite W="512" H="512" PivotX="0.25" PivotY="0.25" SizeX="2" SizeY="2" Layer="Devices" Order="0">
+            <TextureRef Id="Reclaimer.Well" />
+        </Sprite>
+        <Sprite Name="Scrap 1" W="64" H="64" SizeX="0.25" SizeY="0.25" Layer="Devices" Order="1">
+            <TextureRef Id="Reclaimer.Scrap1" />
+            <Position X="0.3906" Y="0.7734" />
+        </Sprite>
+        <Sprite Name="Scrap 2" W="64" H="64" SizeX="0.25" SizeY="0.25" Layer="Devices" Order="1">
+            <TextureRef Id="Reclaimer.Scrap2" />
+            <Position X="0.3906" Y="0.7734" />
+        </Sprite>
+        <Sprite Name="Scrap 3" W="64" H="64" SizeX="0.25" SizeY="0.25" Layer="Devices" Order="1">
+            <TextureRef Id="Reclaimer.Scrap3" />
+            <Position X="0.3906" Y="0.7734" />
+        </Sprite>
+        <Sprite Name="Roller Left" W="128" H="128" SizeX="0.5" SizeY="0.5" Layer="Devices" Order="2">
+            <TextureRef Id="Reclaimer.Roller" />
+            <Position X="0.2031" Y="0.3828" />
+        </Sprite>
+        <Sprite Name="Roller Right" W="128" H="128" SizeX="0.5" SizeY="0.5" Layer="Devices" Order="2">
+            <TextureRef Id="Reclaimer.Roller" />
+            <Position X="0.5781" Y="0.3828" />
+        </Sprite>
+        <Sprite Name="Shard 1" W="24" H="24" SizeX="0.0938" SizeY="0.0938" Layer="Devices" Order="3">
+            <TextureRef Id="Reclaimer.Shard" />
+            <Position X="0.3906" Y="0.7188" />
+        </Sprite>
+        <Sprite Name="Shard 2" W="24" H="24" SizeX="0.0938" SizeY="0.0938" Layer="Devices" Order="3">
+            <TextureRef Id="Reclaimer.Shard" />
+            <Position X="0.3906" Y="0.7188" />
+        </Sprite>
+        <Sprite Name="Glass" W="512" H="512" PivotX="0.25" PivotY="0.25" SizeX="2" SizeY="2" Layer="Devices" Order="4">
+            <TextureRef Id="Reclaimer.Glass" />
+        </Sprite>
+        <Sprite Name="Housing" W="512" H="512" PivotX="0.25" PivotY="0.25" SizeX="2" SizeY="2" Layer="Devices" Order="5">
+            <TextureRef Id="Reclaimer.Housing" />
+        </Sprite>
+        <Sprite Name="Hopper" W="512" H="512" PivotX="0.25" PivotY="0.25" SizeX="2" SizeY="2" Layer="Devices" Order="6">
+            <TextureRef Id="Reclaimer.Hopper" />
+        </Sprite>
+        <Animation Driver="Loop">
+            <AnimSignalRef Id="Running" />
+            <AnimationClipRef Id="ReclaimerRunning" />
+        </Animation>
+        <Animation Driver="Loop">
+            <AnimSignalRef Id="Running" />
+            <AnimationClipRef Id="ReclaimerRattle" />
+        </Animation>
+        <Animation Driver="Transition">
+            <AnimSignalRef Id="Running" />
+            <AnimationClipRef Id="ReclaimerScrap" />
+        </Animation>
+        <Sound Activity="Operating" Id="Reclaimer.Working" />
+        <PowerLights>
+            <Red X="-0.2283" Y="-0.0352" />
+            <Green X="-0.073" Y="-0.0352" />
+        </PowerLights>
+        <Colliders>
+            <BoxCollider IsTrigger="true">
+                <Offset X="0.5" Y="0.5" />
+                <Size X="2" Y="2" />
+            </BoxCollider>
+        </Colliders>
+        <PhysicsProperties Mass="1" Displacement="5" />
+        <ResourceRequirement Quantity="8">
+            <ThingRef Id="Steel"/>
+        </ResourceRequirement>
+        <ResourceRequirement Quantity="4">
+            <ThingRef Id="SteelScrews"/>
+        </ResourceRequirement>
+        <ResourceRequirement Quantity="5">
+            <ThingRef Id="CopperWire"/>
+        </ResourceRequirement>
+        <SalvageLootTableRef Id="SalvageIronCopper" />
+        <Flammability CanBurn="false" />
+        <InteractCells>
+            <Cell X="0" Y="0" />
+            <Cell X="1" Y="0" />
+        </InteractCells>
+    </Reclaimer>
+</Defs>

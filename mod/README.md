@@ -14,7 +14,7 @@ You can also have someone pick an item up, then right-click the machine and choo
 
 - The item's direct ingredients: a Hard Suit gives back Alloys, Plastic, Steel Screws and Steel, not ore.
 - **40%** of each at Salvage level 0, 1% more for each level, up to **60%** at level 20.
-- Fractions are a chance. 15 Steel at 50% is 7, with a 50% chance of one more. A Hammer (1 Wood, 1 Iron Sheet) sometimes gives back nothing.
+- When the amount isn't a whole number, the leftover fraction becomes your chance of getting one more. For example, 50% of 15 Steel is 7.5, so you always get 7 and have a 50% chance of an 8th. Items made from only one or two materials, like a Hammer, can sometimes give back nothing.
 - Items made in batches go in as batches: Steel Screws are made 5 at a time, so the machine shreds 5 at a time. What does not fill a batch is put back out, and a stack too small for one batch says *Reclaim (needs at least 5)*.
 - Shredding takes half as long as crafting the item, less with a skilled operator.
 
@@ -29,7 +29,7 @@ Anything made at a crafting bench: gear, ammunition and materials. Not food, and
 - Oxygen or charge left in an item is lost.
 - It holds 6 items or stacks. Marked items wait where they are until there is room.
 - Your own built structures already give back their full cost through the game's Deconstruct, so the Reclaimer does not take them.
-- If you remove the mod, the game leaves out any Reclaimer you have built, and what was inside it. Empty and deconstruct it first.
+- Before removing the mod, empty and deconstruct any Reclaimer you have built. Otherwise the machine will be missing the next time you load the save.
 
 ## Needs
 
